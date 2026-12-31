@@ -113,7 +113,10 @@ public class JsonPlayerRepository : IRepository<Player>
                              && !p.Username.Equals(player.Username, StringComparison.OrdinalIgnoreCase))
         && player.Games.All(g => g is not null
                                  && !string.IsNullOrWhiteSpace(g.Title)
-                                 && GameRecord.AreValidStats(g.HoursPlayed, g.HighScore));
+                                 && GameRecord.AreValidStats(g.HoursPlayed, g.HighScore))
+        && player.Games.Select(g => g.Title)
+                       .Distinct(StringComparer.OrdinalIgnoreCase)
+                       .Count() == player.Games.Count;
 
     private void BackUp(string reason)
     {
