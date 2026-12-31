@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="../TestProject1/GameLeaderboard.Tests.csproj" Id="57986751-1ee4-4c3e-8020-e0ff23c9b294" />
+  <Project Path="GameLeaderboard.Tests/GameLeaderboard.Tests.csproj" Id="57986751-1ee4-4c3e-8020-e0ff23c9b294" />
   <Project Path="Adu.csproj" />
 </Solution>
